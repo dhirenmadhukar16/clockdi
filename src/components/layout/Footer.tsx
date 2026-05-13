@@ -26,6 +26,7 @@ export function Footer() {
           <ul className="space-y-4 text-sm text-primary-foreground/70">
             <li><Link href="/catalog" className="hover:text-secondary">Machinery Catalog</Link></li>
             <li><Link href="/repair" className="hover:text-secondary">Endoscope Repair</Link></li>
+            <li><Link href="/cabinets" className="hover:text-secondary">Scope Cabinets</Link></li>
             <li><Link href="/innovation" className="hover:text-secondary">Innovation Hub</Link></li>
             <li><Link href="/advisor" className="hover:text-secondary">AI Equipment Advisor</Link></li>
             <li><Link href="/testimonials" className="hover:text-secondary">Clinical Proof</Link></li>

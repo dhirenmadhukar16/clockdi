@@ -44,6 +44,12 @@
       "imageHint": "medical innovation"
     },
     {
+      "id": "scope-cabinets",
+      "description": "Medical scope drying and storage cabinet",
+      "imageUrl": "https://picsum.photos/seed/cabinets/800/600",
+      "imageHint": "medical cabinet"
+    },
+    {
       "id": "testimonial-1",
       "description": "Hospital administrator portrait",
       "imageUrl": "https://picsum.photos/seed/person1/200/200",

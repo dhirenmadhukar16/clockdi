@@ -1,3 +1,4 @@
+
 export type ImagePlaceholder = {
   id: string;
   description: string;
@@ -47,6 +48,12 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
     "description": "Medical engineering innovation hub",
     "imageUrl": "https://picsum.photos/seed/innovate/800/600",
     "imageHint": "medical innovation"
+  },
+  {
+    "id": "scope-cabinets",
+    "description": "Medical scope drying and storage cabinet",
+    "imageUrl": "https://picsum.photos/seed/cabinets/800/600",
+    "imageHint": "medical cabinet"
   },
   {
     "id": "testimonial-1",
