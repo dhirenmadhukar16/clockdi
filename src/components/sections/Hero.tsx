@@ -1,7 +1,8 @@
+
 import { Button } from "@/components/ui/button";
 import Image from "next/image";
 import Link from "next/link";
-import { PlaceHolderImages } from "@/app/lib/placeholder-images";
+import { PlaceHolderImages } from "@/app/lib/image-data";
 import { ArrowRight, Zap, ShoppingBag } from "lucide-react";
 
 export function Hero() {
@@ -59,6 +60,7 @@ export function Hero() {
                 width={1200}
                 height={800}
                 className="object-cover w-full h-[500px]"
+                priority
               />
             </div>
             <div className="absolute -top-6 -right-6 w-32 h-32 bg-secondary/10 rounded-full blur-3xl" />

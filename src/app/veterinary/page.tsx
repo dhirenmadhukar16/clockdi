@@ -7,8 +7,6 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { 
   PawPrint, 
   Stethoscope, 
-  Search, 
-  Wrench, 
   ShieldCheck, 
   Zap, 
   CheckCircle2, 
@@ -19,7 +17,7 @@ import {
 } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
-import { PlaceHolderImages } from "@/app/lib/placeholder-images";
+import { PlaceHolderImages } from "@/app/lib/image-data";
 
 const advantages = [
   {
@@ -55,7 +53,7 @@ const advantages = [
 ];
 
 export default function VeterinaryPage() {
-  const vetImage = PlaceHolderImages.find(img => img.id === "veterinary-scope");
+  const vetImage = PlaceHolderImages?.find(img => img.id === "veterinary-scope");
 
   return (
     <div className="space-y-0">

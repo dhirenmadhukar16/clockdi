@@ -19,7 +19,7 @@ import {
 } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
-import { PlaceHolderImages } from "@/app/lib/placeholder-images";
+import { PlaceHolderImages } from "@/app/lib/image-data";
 
 const customizations = [
   "Customizable cabinet height and width",
@@ -58,7 +58,7 @@ const advantages = [
 ];
 
 export default function CabinetsPage() {
-  const cabImage = PlaceHolderImages.find(img => img.id === "scope-cabinets");
+  const cabImage = PlaceHolderImages?.find(img => img.id === "scope-cabinets");
 
   return (
     <div className="space-y-0">
