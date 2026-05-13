@@ -2,4 +2,4 @@ import { PlaceHolderImages as appImages, type ImagePlaceholder as appType } from
 
 export type ImagePlaceholder = appType;
 
-export const PlaceHolderImages: ImagePlaceholder[] = appImages;
+export const PlaceHolderImages: ImagePlaceholder[] = appImages || [];
