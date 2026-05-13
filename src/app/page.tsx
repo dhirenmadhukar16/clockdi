@@ -1,4 +1,3 @@
-
 import { Hero } from "@/components/sections/Hero";
 import { InnovationHub } from "@/components/sections/InnovationHub";
 import { EquipmentCatalog } from "@/components/sections/EquipmentCatalog";
@@ -6,7 +5,7 @@ import { ClinicalProof } from "@/components/sections/ClinicalProof";
 import { AIAdvisorCta } from "@/components/sections/AIAdvisorCta";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
-import { ArrowRight, ChevronRight, Sparkles } from "lucide-react";
+import { ArrowRight, ChevronRight, Sparkles, ShieldCheck, Award, Landmark, FileCheck } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 
 export default function Home() {
@@ -52,6 +51,49 @@ export default function Home() {
                 <ArrowRight className="ml-2 w-5 h-5 transition-transform group-hover:translate-x-1" />
               </Link>
             </Button>
+          </div>
+        </div>
+      </section>
+
+      {/* Certifications Section */}
+      <section className="py-24 bg-primary text-primary-foreground overflow-hidden">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-16 space-y-4">
+            <Badge variant="outline" className="border-white/20 text-white px-4 py-1">Accredited & Verified</Badge>
+            <h2 className="text-3xl md:text-5xl font-headline font-bold">Regulatory & Quality Compliance</h2>
+            <p className="text-lg opacity-70 max-w-2xl mx-auto">
+              Our facilities and machinery adhere to the highest international and Indian medical standards to ensure patient safety.
+            </p>
+          </div>
+          
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div className="bg-white/5 backdrop-blur-sm border border-white/10 p-8 rounded-[2rem] space-y-4 hover:bg-white/10 transition-colors">
+              <ShieldCheck className="w-12 h-12 text-secondary" />
+              <h3 className="text-xl font-bold">ISO 13485:2016</h3>
+              <p className="text-sm opacity-70">International quality management standard for medical device manufacturing and precision engineering.</p>
+              <div className="text-[10px] font-bold uppercase tracking-widest text-secondary">Certified Quality</div>
+            </div>
+            
+            <div className="bg-white/5 backdrop-blur-sm border border-white/10 p-8 rounded-[2rem] space-y-4 hover:bg-white/10 transition-colors">
+              <Landmark className="w-12 h-12 text-secondary" />
+              <h3 className="text-xl font-bold">DPIIT Approved</h3>
+              <p className="text-sm opacity-70">Recognized by the Department for Promotion of Industry and Internal Trade, Ministry of Commerce & Industry.</p>
+              <div className="text-[10px] font-bold uppercase tracking-widest text-secondary">Govt. of India Recognized</div>
+            </div>
+
+            <div className="bg-white/5 backdrop-blur-sm border border-white/10 p-8 rounded-[2rem] space-y-4 hover:bg-white/10 transition-colors">
+              <FileCheck className="w-12 h-12 text-secondary" />
+              <h3 className="text-xl font-bold">CDSCO Licensed</h3>
+              <p className="text-sm opacity-70">Full manufacturing and distribution licenses granted by the Central Drugs Standard Control Organisation.</p>
+              <div className="text-[10px] font-bold uppercase tracking-widest text-secondary">Regulatory Compliant</div>
+            </div>
+
+            <div className="bg-white/5 backdrop-blur-sm border border-white/10 p-8 rounded-[2rem] space-y-4 hover:bg-white/10 transition-colors">
+              <Award className="w-12 h-12 text-secondary" />
+              <h3 className="text-xl font-bold">MAKE IN INDIA</h3>
+              <p className="text-sm opacity-70">Proudly contributing to India's self-reliance in high-precision medical technology and surgical robotics.</p>
+              <div className="text-[10px] font-bold uppercase tracking-widest text-secondary">Indigenous Innovation</div>
+            </div>
           </div>
         </div>
       </section>
