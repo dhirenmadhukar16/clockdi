@@ -1,3 +1,4 @@
+
 "use client";
 
 import Link from "next/link";
@@ -9,7 +10,6 @@ import { cn } from "@/lib/utils";
 
 const navItems = [
   { label: "Home", href: "/" },
-  { label: "Shop Inventory", href: "/catalog" },
   { label: "Repair", href: "/repair" },
   { label: "Cabinets", href: "/cabinets" },
   { label: "Expertise", href: "/innovation" },
