@@ -25,10 +25,10 @@ export function Footer() {
           <h4 className="font-headline font-bold mb-6">Quick Links</h4>
           <ul className="space-y-4 text-sm text-primary-foreground/70">
             <li><Link href="/catalog" className="hover:text-secondary">Machinery Catalog</Link></li>
+            <li><Link href="/repair" className="hover:text-secondary">Endoscope Repair</Link></li>
             <li><Link href="/innovation" className="hover:text-secondary">Innovation Hub</Link></li>
             <li><Link href="/advisor" className="hover:text-secondary">AI Equipment Advisor</Link></li>
             <li><Link href="/testimonials" className="hover:text-secondary">Clinical Proof</Link></li>
-            <li><Link href="/blog" className="hover:text-secondary">Medical Blog</Link></li>
           </ul>
         </div>
 
@@ -37,7 +37,7 @@ export function Footer() {
           <ul className="space-y-4 text-sm text-primary-foreground/70">
             <li><Link href="/contact" className="hover:text-secondary">Request a Quote</Link></li>
             <li><Link href="/contact" className="hover:text-secondary">Technical Inquiry</Link></li>
-            <li><Link href="#" className="hover:text-secondary">Service Maintenance</Link></li>
+            <li><Link href="/repair" className="hover:text-secondary">Service & Maintenance</Link></li>
             <li><Link href="#" className="hover:text-secondary">Privacy Policy</Link></li>
             <li><Link href="#" className="hover:text-secondary">Terms of Service</Link></li>
           </ul>

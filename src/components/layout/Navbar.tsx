@@ -4,16 +4,16 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Button } from "@/components/ui/button";
-import { Clock, Menu, X } from "lucide-react";
+import { Clock, Menu, X, Settings } from "lucide-react";
 import { useState } from "react";
 import { cn } from "@/lib/utils";
 
 const navItems = [
   { label: "Home", href: "/" },
   { label: "Catalog", href: "/catalog" },
+  { label: "Repair", href: "/repair" },
   { label: "Expertise", href: "/innovation" },
   { label: "About", href: "/about" },
-  { label: "Testimonials", href: "/testimonials" },
   { label: "Blog", href: "/blog" },
   { label: "Contact", href: "/contact" },
 ];
@@ -40,13 +40,13 @@ export function Navbar() {
               href={item.href}
               className={cn(
                 "text-sm font-medium transition-colors hover:text-primary",
-                pathname === item.href ? "text-primary" : "text-muted-foreground"
+                pathname === item.href ? "text-primary font-bold" : "text-muted-foreground"
               )}
             >
               {item.label}
             </Link>
           ))}
-          <Button size="sm" asChild>
+          <Button size="sm" asChild className="ml-4">
             <Link href="/advisor">AI Advisor</Link>
           </Button>
         </nav>
