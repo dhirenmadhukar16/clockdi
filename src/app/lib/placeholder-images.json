@@ -50,6 +50,12 @@
       "imageHint": "medical cabinet"
     },
     {
+      "id": "veterinary-scope",
+      "description": "Veterinary endoscopy procedure on a small animal",
+      "imageUrl": "https://picsum.photos/seed/vet-scope/800/600",
+      "imageHint": "veterinary endoscope"
+    },
+    {
       "id": "testimonial-1",
       "description": "Hospital administrator portrait",
       "imageUrl": "https://picsum.photos/seed/person1/200/200",
