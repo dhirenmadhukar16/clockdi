@@ -1,8 +1,9 @@
+
 import { Button } from "@/components/ui/button";
 import Image from "next/image";
 import Link from "next/link";
 import { PlaceHolderImages } from "@/app/lib/placeholder-images";
-import { ArrowRight, Zap } from "lucide-react";
+import { ArrowRight, Zap, ShoppingBag } from "lucide-react";
 
 export function Hero() {
   const heroImage = PlaceHolderImages?.find(img => img.id === "hero-medical");
@@ -20,12 +21,13 @@ export function Hero() {
               Precision Machinery for <span className="text-secondary">Modern Medicine.</span>
             </h1>
             <p className="text-lg md:text-xl text-muted-foreground leading-relaxed max-w-xl">
-              ClockPulse Digital provides hospital-grade technology engineered for absolute reliability. Explore our modular equipment catalog and discover clinical excellence.
+              ClockPulse Digital provides hospital-grade technology engineered for absolute reliability. Explore our modular equipment inventory and discover clinical excellence.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
-              <Button size="lg" className="h-14 px-8 text-md font-medium" asChild>
-                <Link href="/catalog">
-                  Explore Showroom <ArrowRight className="ml-2 w-5 h-5" />
+              <Button size="lg" className="h-14 px-8 text-md font-bold bg-secondary hover:bg-secondary/90 text-white border-none shadow-lg shadow-secondary/20 group" asChild>
+                <Link href="/catalog" className="flex items-center gap-2">
+                  <ShoppingBag className="w-5 h-5 transition-transform group-hover:scale-110" />
+                  Shop Inventory
                 </Link>
               </Button>
               <Button size="lg" variant="outline" className="h-14 px-8 text-md font-medium" asChild>

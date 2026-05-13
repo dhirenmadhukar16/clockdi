@@ -4,13 +4,13 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Button } from "@/components/ui/button";
-import { Clock, Menu, X, Settings } from "lucide-react";
+import { Clock, Menu, X, ShoppingCart } from "lucide-react";
 import { useState } from "react";
 import { cn } from "@/lib/utils";
 
 const navItems = [
   { label: "Home", href: "/" },
-  { label: "Catalog", href: "/catalog" },
+  { label: "Shop Inventory", href: "/catalog" },
   { label: "Repair", href: "/repair" },
   { label: "Cabinets", href: "/cabinets" },
   { label: "Expertise", href: "/innovation" },
@@ -47,7 +47,13 @@ export function Navbar() {
               {item.label}
             </Link>
           ))}
-          <Button size="sm" asChild className="ml-4">
+          <Button size="sm" asChild className="ml-4 bg-secondary hover:bg-secondary/90 text-white border-none">
+            <Link href="/catalog" className="flex items-center gap-2">
+              <ShoppingCart className="w-4 h-4" />
+              Shop Inventory
+            </Link>
+          </Button>
+          <Button size="sm" variant="outline" asChild className="ml-2">
             <Link href="/advisor">AI Advisor</Link>
           </Button>
         </nav>
@@ -75,9 +81,14 @@ export function Navbar() {
                 {item.label}
               </Link>
             ))}
-            <Button className="w-full" asChild onClick={() => setIsOpen(false)}>
-              <Link href="/advisor">AI Equipment Advisor</Link>
-            </Button>
+            <div className="grid grid-cols-1 gap-3 pt-4 border-t">
+              <Button className="w-full bg-secondary text-white" asChild onClick={() => setIsOpen(false)}>
+                <Link href="/catalog">Shop Inventory</Link>
+              </Button>
+              <Button className="w-full" asChild onClick={() => setIsOpen(false)}>
+                <Link href="/advisor">AI Equipment Advisor</Link>
+              </Button>
+            </div>
           </nav>
         </div>
       )}

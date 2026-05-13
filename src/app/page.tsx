@@ -1,3 +1,4 @@
+
 import { Hero } from "@/components/sections/Hero";
 import { InnovationHub } from "@/components/sections/InnovationHub";
 import { EquipmentCatalog } from "@/components/sections/EquipmentCatalog";
@@ -5,7 +6,7 @@ import { ClinicalProof } from "@/components/sections/ClinicalProof";
 import { AIAdvisorCta } from "@/components/sections/AIAdvisorCta";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
-import { ArrowRight, ChevronRight, Sparkles, ShieldCheck, Award, Landmark, FileCheck } from "lucide-react";
+import { ArrowRight, ChevronRight, Sparkles, ShieldCheck, Award, Landmark, FileCheck, ShoppingBag } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 
 export default function Home() {
@@ -38,17 +39,17 @@ export default function Home() {
       <section className="py-24 md:py-32 bg-white">
         <div className="container mx-auto px-4">
           <div className="text-center mb-20 space-y-6">
-            <h2 className="text-4xl md:text-5xl font-headline font-bold text-primary">Precision Machinery Showroom</h2>
+            <h2 className="text-4xl md:text-5xl font-headline font-bold text-primary">Precision Inventory Showroom</h2>
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
               Explore our modular equipment catalog engineered for high-demand surgical and diagnostic environments.
             </p>
           </div>
           <EquipmentCatalog limit={4} />
           <div className="mt-16 text-center">
-            <Button size="lg" className="h-14 px-10 text-md font-bold group" asChild>
+            <Button size="lg" className="h-14 px-10 text-md font-bold group bg-secondary hover:bg-secondary/90 text-white border-none" asChild>
               <Link href="/catalog">
-                Browse Full Catalog 
-                <ArrowRight className="ml-2 w-5 h-5 transition-transform group-hover:translate-x-1" />
+                Browse Shop Inventory
+                <ShoppingBag className="ml-2 w-5 h-5 transition-transform group-hover:scale-110" />
               </Link>
             </Button>
           </div>
