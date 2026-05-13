@@ -1,4 +1,3 @@
-
 import { Button } from "@/components/ui/button";
 import Image from "next/image";
 import Link from "next/link";
@@ -31,7 +30,7 @@ export function Hero() {
                 </Link>
               </Button>
               <Button size="lg" variant="outline" className="h-14 px-8 text-md font-medium" asChild>
-                <Link href="/advisor">AI Advisor Tool</Link>
+                <Link href="/contact">Inquire Now</Link>
               </Button>
             </div>
             <div className="flex items-center gap-8 pt-4">
@@ -60,7 +59,6 @@ export function Hero() {
                 width={1200}
                 height={800}
                 className="object-cover w-full h-[500px]"
-                data-ai-hint="hospital machinery"
               />
             </div>
             <div className="absolute -top-6 -right-6 w-32 h-32 bg-secondary/10 rounded-full blur-3xl" />

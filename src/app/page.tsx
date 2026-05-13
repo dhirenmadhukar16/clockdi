@@ -1,9 +1,7 @@
-
 import { Hero } from "@/components/sections/Hero";
 import { InnovationHub } from "@/components/sections/InnovationHub";
 import { EquipmentCatalog } from "@/components/sections/EquipmentCatalog";
 import { ClinicalProof } from "@/components/sections/ClinicalProof";
-import { AIAdvisorCta } from "@/components/sections/AIAdvisorCta";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import { ArrowRight, ChevronRight, Sparkles, ShieldCheck, Award, Landmark, FileCheck, ShoppingBag } from "lucide-react";
@@ -98,9 +96,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
-      {/* AI Advisor CTA */}
-      <AIAdvisorCta />
 
       {/* Clinical Proof Center */}
       <section className="py-24 md:py-32 bg-[#fcfdfe]">

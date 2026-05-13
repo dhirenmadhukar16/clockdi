@@ -1,4 +1,3 @@
-
 "use client";
 
 import Link from "next/link";
@@ -53,9 +52,6 @@ export function Navbar() {
               Shop Inventory
             </Link>
           </Button>
-          <Button size="sm" variant="outline" asChild className="ml-2">
-            <Link href="/advisor">AI Advisor</Link>
-          </Button>
         </nav>
 
         {/* Mobile Toggle */}
@@ -84,9 +80,6 @@ export function Navbar() {
             <div className="grid grid-cols-1 gap-3 pt-4 border-t">
               <Button className="w-full bg-secondary text-white" asChild onClick={() => setIsOpen(false)}>
                 <Link href="/catalog">Shop Inventory</Link>
-              </Button>
-              <Button className="w-full" asChild onClick={() => setIsOpen(false)}>
-                <Link href="/advisor">AI Equipment Advisor</Link>
               </Button>
             </div>
           </nav>

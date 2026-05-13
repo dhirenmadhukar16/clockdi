@@ -1,4 +1,3 @@
-
 import Link from "next/link";
 import { Clock, Mail, Phone, MapPin, Linkedin, Twitter, Facebook } from "lucide-react";
 
@@ -28,8 +27,8 @@ export function Footer() {
             <li><Link href="/repair" className="hover:text-secondary">Endoscope Repair</Link></li>
             <li><Link href="/cabinets" className="hover:text-secondary">Scope Cabinets</Link></li>
             <li><Link href="/innovation" className="hover:text-secondary">Innovation Hub</Link></li>
-            <li><Link href="/advisor" className="hover:text-secondary">AI Equipment Advisor</Link></li>
             <li><Link href="/testimonials" className="hover:text-secondary">Clinical Proof</Link></li>
+            <li><Link href="/blog" className="hover:text-secondary">Medical Blog</Link></li>
           </ul>
         </div>
 

@@ -1,4 +1,5 @@
 import { config } from 'dotenv';
 config();
 
-import '@/ai/flows/ai-equipment-advisor-recommendation.ts';
+// Flows are registered by importing them.
+// Unused flows should be commented out or removed.
