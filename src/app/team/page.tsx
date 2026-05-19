@@ -56,13 +56,15 @@ export default function TeamPage() {
         <div className="absolute top-0 right-0 w-64 h-64 bg-secondary/20 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2" />
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center relative z-10">
           <div className="relative aspect-square max-w-md mx-auto lg:mx-0">
+            {/* User: Replace the src with your uploaded photo path */}
             <div className="absolute inset-0 border-4 border-white/20 rounded-[2rem] rotate-3 scale-105" />
-            <div className="relative h-full w-full rounded-[2rem] overflow-hidden shadow-2xl">
+            <div className="relative h-full w-full rounded-[2rem] overflow-hidden shadow-2xl bg-white/10">
               <Image 
                 src="https://picsum.photos/seed/sudhakar/800/800" 
                 alt="Sudhakar - Founder" 
                 fill
                 className="object-cover"
+                priority
               />
             </div>
           </div>
@@ -74,8 +76,8 @@ export default function TeamPage() {
                 "Our mission is simple: to bring global precision standards to the Indian medical landscape. Every machine we manufacture is a commitment to a patient's life."
               </p>
             </div>
-            <p className="opacity-70 leading-relaxed">
-              With decades of experience in clinical engineering and a vision for indigenous innovation, Sudhakar founded ClockPulse Digital to bridge the gap between high-cost global equipment and local accessibility. Under his leadership, the company has achieved ISO 13485 certification and served over 50 countries.
+            <p className="opacity-70 leading-relaxed text-sm md:text-base">
+              With decades of experience in clinical engineering and a vision for indigenous innovation, Sudhakar founded ClockPulse Digital to bridge the gap between high-cost global equipment and local accessibility. Under his leadership, the company has achieved ISO 13485 certification and served healthcare providers in over 50 countries.
             </p>
             <div className="flex justify-center lg:justify-start gap-4">
               <a href="#" className="p-3 bg-white/10 rounded-xl hover:bg-white/20 transition-colors">
