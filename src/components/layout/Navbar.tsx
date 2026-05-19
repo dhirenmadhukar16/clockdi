@@ -1,3 +1,4 @@
+
 "use client";
 
 import Link from "next/link";
@@ -11,7 +12,7 @@ const navItems = [
   { label: "Home", href: "/" },
   { label: "Scope Cabinets", href: "/cabinets" },
   { label: "Endoscope Repair", href: "/repair" },
-  { label: "Veterinary Endoscope", href: "/veterinary" },
+  { label: "Our Team", href: "/team" },
   { label: "EDC Difference", href: "/edc-difference" },
   { label: "About Us", href: "/about" },
   { label: "Contact", href: "/contact" },
