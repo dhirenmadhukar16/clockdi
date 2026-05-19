@@ -84,16 +84,17 @@ export default function CabinetsPage() {
                 </Button>
               </div>
             </div>
-            <div className="relative hidden lg:block">
-              <div className="aspect-[4/5] rounded-[3rem] overflow-hidden shadow-2xl border-4 border-white/10">
+            <div className="relative flex justify-center lg:block">
+              <div className="relative aspect-[3/5] w-[300px] lg:w-[350px] rounded-[2rem] overflow-hidden shadow-2xl border-4 border-white/10 bg-white">
                 <Image 
                   src={cabImage?.imageUrl || "https://picsum.photos/seed/cabinets/800/1000"} 
                   alt="Endoscope Drying Cabinet" 
                   fill
-                  className="object-cover"
+                  className="object-contain p-4"
+                  priority
                 />
               </div>
-              <div className="absolute -top-8 -right-8 bg-white p-6 rounded-2xl shadow-xl border max-w-xs space-y-2">
+              <div className="absolute -top-8 -right-8 bg-white p-6 rounded-2xl shadow-xl border max-w-xs space-y-2 hidden md:block">
                 <div className="flex items-center gap-2 text-primary font-bold">
                   <ShieldCheck className="w-5 h-5 text-secondary" /> 
                   <span>12-Year Warranty</span>
