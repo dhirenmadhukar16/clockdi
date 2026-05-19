@@ -4,18 +4,17 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Button } from "@/components/ui/button";
-import { Activity, Menu, X, ShoppingCart } from "lucide-react";
+import { Activity, Menu, X, ShoppingCart, Wrench } from "lucide-react";
 import { useState } from "react";
 import { cn } from "@/lib/utils";
 
 const navItems = [
   { label: "Home", href: "/" },
-  { label: "Scope Cabinets", href: "/cabinets" },
-  { label: "Endoscope Repair", href: "/repair" },
-  { label: "Our Team", href: "/team" },
-  { label: "EDC Difference", href: "/edc-difference" },
-  { label: "About Us", href: "/about" },
-  { label: "Contact", href: "/contact" },
+  { label: "Catalog", href: "/catalog" },
+  { label: "Spare Parts", href: "/parts" },
+  { label: "Service Tickets", href: "/tickets" },
+  { label: "Digital Passport", href: "/digital-passport" },
+  { label: "About", href: "/about" },
 ];
 
 export function Navbar() {
@@ -33,7 +32,7 @@ export function Navbar() {
         </Link>
 
         {/* Desktop Navigation */}
-        <nav className="hidden md:flex items-center gap-8">
+        <nav className="hidden xl:flex items-center gap-6">
           {navItems.map((item) => (
             <Link
               key={item.href}
@@ -46,7 +45,7 @@ export function Navbar() {
               {item.label}
             </Link>
           ))}
-          <Button size="sm" asChild className="ml-4 bg-secondary hover:bg-secondary/90 text-white border-none shadow-lg shadow-secondary/20">
+          <Button size="sm" asChild className="ml-4 bg-primary hover:bg-primary/90 text-white border-none shadow-lg shadow-primary/20">
             <Link href="/catalog" className="flex items-center gap-2">
               <ShoppingCart className="w-4 h-4" />
               Shop Inventory
@@ -55,14 +54,14 @@ export function Navbar() {
         </nav>
 
         {/* Mobile Toggle */}
-        <button className="md:hidden" onClick={() => setIsOpen(!isOpen)}>
-          {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+        <button className="xl:hidden" onClick={() => setIsOpen(!isOpen)}>
+          {isOpen ? <X className="w-6 h-6 text-primary" /> : <Menu className="w-6 h-6 text-primary" />}
         </button>
       </div>
 
       {/* Mobile Menu */}
       {isOpen && (
-        <div className="md:hidden absolute top-16 left-0 w-full bg-background border-b p-4 animate-in slide-in-from-top duration-300">
+        <div className="xl:hidden absolute top-16 left-0 w-full bg-background border-b p-4 animate-in slide-in-from-top duration-300 shadow-2xl">
           <nav className="flex flex-col gap-4">
             {navItems.map((item) => (
               <Link
@@ -70,15 +69,15 @@ export function Navbar() {
                 href={item.href}
                 onClick={() => setIsOpen(false)}
                 className={cn(
-                  "text-lg font-medium p-2",
-                  pathname === item.href ? "text-primary bg-muted rounded-md" : "text-muted-foreground"
+                  "text-lg font-medium p-3 rounded-xl",
+                  pathname === item.href ? "text-primary bg-primary/5" : "text-muted-foreground"
                 )}
               >
                 {item.label}
               </Link>
             ))}
             <div className="grid grid-cols-1 gap-3 pt-4 border-t">
-              <Button className="w-full bg-secondary text-white border-none" asChild onClick={() => setIsOpen(false)}>
+              <Button className="w-full bg-secondary text-white border-none h-12" asChild onClick={() => setIsOpen(false)}>
                 <Link href="/catalog">Shop Inventory</Link>
               </Button>
             </div>

@@ -1,0 +1,51 @@
+
+{
+  "entities": {
+    "SparePart": {
+      "title": "Spare Part",
+      "description": "A technical component or consumable for medical machinery.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "partNumber": { "type": "string" },
+        "category": { "type": "string" },
+        "description": { "type": "string" },
+        "compatibility": { "type": "array", "items": { "type": "string" } },
+        "price": { "type": "string", "description": "Quote string" }
+      },
+      "required": ["name", "partNumber", "category"]
+    },
+    "ServiceTicket": {
+      "title": "Service Ticket",
+      "description": "A maintenance or repair request for a piece of equipment.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "facilityName": { "type": "string" },
+        "contactEmail": { "type": "string" },
+        "serialNumber": { "type": "string" },
+        "status": { 
+          "type": "string", 
+          "enum": ["open", "in-progress", "resolved", "closed"] 
+        },
+        "priority": { "type": "string", "enum": ["low", "medium", "high", "critical"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["facilityName", "contactEmail", "serialNumber", "title"]
+    }
+  },
+  "auth": {
+    "providers": ["google.com"]
+  },
+  "firestore": {
+    "/spare-parts/{partId}": {
+      "schema": "#/backend/entities/SparePart",
+      "description": "Collection of available spare parts."
+    },
+    "/service-tickets/{ticketId}": {
+      "schema": "#/backend/entities/ServiceTicket",
+      "description": "Service and repair tickets submitted by facilities."
+    }
+  }
+}
