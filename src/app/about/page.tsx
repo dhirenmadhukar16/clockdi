@@ -1,5 +1,5 @@
 import { Badge } from "@/components/ui/badge";
-import { CheckCircle2, Target, Rocket, Landmark } from "lucide-react";
+import { CheckCircle2, Target, Rocket, Landmark, Award, ShieldCheck, Users } from "lucide-react";
 
 export default function AboutPage() {
   return (
@@ -12,7 +12,10 @@ export default function AboutPage() {
             We are <span className="text-secondary">ClockPulse Digital.</span>
           </h1>
           <p className="text-lg text-muted-foreground leading-relaxed">
-            ClockPulse Digital is a leading provider of modular medical equipment and precision hospital machinery. We combine advanced engineering with clinical insight to deliver solutions that empower healthcare providers and improve patient outcomes.
+            ClockPulse Digital (Clock Systems Pvt Ltd) is a mid-size Indian manufacturer of precision hospital equipment and replacement parts. We specialize in endoscopy systems and a broad range of surgical/medical devices. Our mission is to <strong>advance patient care</strong> with high-quality, certified products and outstanding service.
+          </p>
+          <p className="text-lg text-muted-foreground leading-relaxed">
+            Leveraging decades of R&D and global partnerships, we serve hospitals and clinics in India and worldwide. Our team comprises skilled engineers, quality experts, and service professionals committed to improving healthcare efficiency.
           </p>
           <div className="grid grid-cols-2 gap-6">
             {[
@@ -47,8 +50,8 @@ export default function AboutPage() {
             <Rocket className="w-6 h-6" />
           </div>
           <h2 className="text-3xl font-headline font-bold">Our Vision</h2>
-          <p className="opacity-80 leading-relaxed">
-            To be the world’s most trusted partner in medical machinery, enabling a future where every clinical facility has access to precision diagnostics and surgical automation.
+          <p className="opacity-80 leading-relaxed text-lg">
+            To be India’s leading medical equipment partner, enabling world-class patient care through innovation and quality. We combine precision engineering with a commitment to reliability, constantly upgrading our offerings to meet evolving healthcare needs.
           </p>
         </div>
         <div className="bg-secondary text-secondary-foreground p-12 rounded-[3rem] space-y-6">
@@ -56,8 +59,8 @@ export default function AboutPage() {
             <Target className="w-6 h-6" />
           </div>
           <h2 className="text-3xl font-headline font-bold">Our Mission</h2>
-          <p className="opacity-80 leading-relaxed">
-            To design and manufacture modular hospital equipment that exceeds safety standards while maximizing facility efficiency through innovative IoT and AI integration.
+          <p className="opacity-80 leading-relaxed text-lg">
+            To design, manufacture, and deliver superior hospital machinery and device components that exceed customer expectations. We invest in state-of-the-art manufacturing using premium materials and advanced technology to ensure every product meets the highest safety standards.
           </p>
         </div>
       </section>
@@ -68,22 +71,27 @@ export default function AboutPage() {
           <h2 className="text-3xl md:text-5xl font-headline font-bold text-primary">Core Values</h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">The principles that guide every weld, every line of code, and every technical consultation.</p>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {[
             {
               title: "Quality First",
-              desc: "Uncompromising adherence to ISO and global medical device regulations to ensure patient safety.",
-              icon: Landmark
+              desc: "ISO 13485:2016 and ISO 9001:2015 certified. Every product is tested to meet global regulations like CE, FDA, and BIS/CDSCO.",
+              icon: ShieldCheck
             },
             {
               title: "Integrity",
-              desc: "Transparent engineering processes and ethical business practices in every partnership.",
+              desc: "Ethical business practices and transparent communication. We uphold strict compliance with Indian and international healthcare norms.",
               icon: Target
             },
             {
               title: "Innovation",
-              desc: "Continual investment in R&D to lead the industry in modular design and diagnostic accuracy.",
+              desc: "Continual investment in R&D to lead the industry in modular design, diagnostic accuracy, and ergonomics.",
               icon: Rocket
+            },
+            {
+              title: "Customer Commitment",
+              desc: "End-to-end support with OEM/private-label options. Trusted by thousands of clients in 50+ countries.",
+              icon: Users
             }
           ].map((v, i) => (
             <div key={i} className="p-10 rounded-3xl bg-white border shadow-sm space-y-6 hover:shadow-md transition-shadow">
@@ -91,7 +99,7 @@ export default function AboutPage() {
                 <v.icon className="w-6 h-6" />
               </div>
               <h3 className="text-xl font-headline font-bold text-primary">{v.title}</h3>
-              <p className="text-muted-foreground leading-relaxed">{v.desc}</p>
+              <p className="text-muted-foreground leading-relaxed text-sm">{v.desc}</p>
             </div>
           ))}
         </div>
