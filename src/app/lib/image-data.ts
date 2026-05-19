@@ -8,4 +8,5 @@ export type ImagePlaceholder = {
   imageHint: string;
 };
 
-export const PlaceHolderImages: ImagePlaceholder[] = placeholderData.placeholderImages;
+// Defensive export to ensure PlaceHolderImages is always an array
+export const PlaceHolderImages: ImagePlaceholder[] = (placeholderData as any)?.placeholderImages || [];
