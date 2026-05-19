@@ -1,11 +1,14 @@
 
 import { InnovationHub } from "@/components/sections/InnovationHub";
 import { Button } from "@/components/ui/button";
-import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { ArrowRight, Lightbulb, Workflow, Microchip } from "lucide-react";
+import { Lightbulb, Workflow, Microchip } from "lucide-react";
+import { PlaceHolderImages } from "@/app/lib/image-data";
+import Image from "next/image";
 
 export default function InnovationPage() {
+  const caseImage = PlaceHolderImages.find(img => img.id === "innovation-lab");
+
   return (
     <div className="container mx-auto px-4 py-24 space-y-24">
       <div className="max-w-3xl space-y-6">
@@ -48,8 +51,14 @@ export default function InnovationPage() {
             </div>
             <Button className="w-fit" size="lg">Read Full Story</Button>
           </div>
-          <div className="aspect-square lg:aspect-auto">
-            <img src="https://picsum.photos/seed/case1/800/800" alt="Innovation Case Study" className="w-full h-full object-cover" />
+          <div className="relative aspect-square lg:aspect-auto">
+            <Image 
+              src={caseImage?.imageUrl || "https://picsum.photos/seed/innovate/800/800"} 
+              alt={caseImage?.description || "Innovation Case Study"} 
+              fill
+              className="object-cover"
+              data-ai-hint={caseImage?.imageHint || "medical innovation"}
+            />
           </div>
         </div>
       </section>

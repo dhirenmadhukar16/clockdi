@@ -1,4 +1,6 @@
 
+"use client";
+
 import { Button } from "@/components/ui/button";
 import Image from "next/image";
 import Link from "next/link";
@@ -21,13 +23,13 @@ export function Hero() {
               Precision-Engineered <span className="text-secondary">Hospital Equipment.</span>
             </h1>
             <p className="text-lg md:text-xl text-muted-foreground leading-relaxed max-w-xl">
-              MedTech Innovations delivers world-class precision engineering for superior patient care. ISO 13485 certified manufacturing with NABH/JCI compliance.
+              ClockPulse Digital delivers world-class precision engineering for superior patient care. ISO 13485 certified manufacturing with NABH/JCI compliance.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Button size="lg" className="h-14 px-8 text-md font-bold bg-secondary hover:bg-secondary/90 text-white border-none shadow-lg shadow-secondary/20 group" asChild>
                 <Link href="/catalog" className="flex items-center gap-2">
                   <ShoppingBag className="w-5 h-5 transition-transform group-hover:scale-110" />
-                  View Catalog
+                  Shop Inventory
                 </Link>
               </Button>
               <Button size="lg" variant="outline" className="h-14 px-8 text-md font-medium" asChild>
@@ -55,11 +57,12 @@ export function Hero() {
           <div className="relative animate-in fade-in slide-in-from-right duration-1000">
             <div className="relative z-10 rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
               <Image
-                src={heroImage?.imageUrl || "https://picsum.photos/seed/medtech-hero/1200/800"}
-                alt="MedTech Innovations Manufacturing Lab"
+                src={heroImage?.imageUrl || "https://picsum.photos/seed/medical-1/1200/800"}
+                alt={heroImage?.description || "MedTech Innovations Manufacturing Lab"}
                 width={1200}
                 height={800}
                 className="object-cover w-full h-[500px]"
+                data-ai-hint={heroImage?.imageHint || "hospital machinery"}
                 priority
               />
             </div>

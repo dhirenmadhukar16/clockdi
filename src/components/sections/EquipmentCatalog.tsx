@@ -1,3 +1,4 @@
+
 "use client";
 
 import { Card, CardContent, CardFooter } from "@/components/ui/card";
@@ -6,6 +7,7 @@ import { Badge } from "@/components/ui/badge";
 import { ArrowRight, Zap, Boxes } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
+import Image from "next/image";
 
 const categories = [
   "All Inventory",
@@ -29,6 +31,7 @@ const products = [
     description: "Flexible PTFE-lined shaft for gastroscopes. Restores channels to OEM specs.",
     price: "Inquire for Quote",
     imageUrl: "https://picsum.photos/seed/itube/600/400",
+    imageHint: "medical tubing",
     features: ["PTFE Lined", "9.35mm OD", "316L SS"]
   },
   {
@@ -38,6 +41,7 @@ const products = [
     description: "Complete assembly for Olympus GIF-HQ190. Restores full 180° range.",
     price: "Inquire for Quote",
     imageUrl: "https://picsum.photos/seed/bending/600/400",
+    imageHint: "precision engineering",
     features: ["180° Flex", "Pre-stressed Cable", "IPX7 Rated"]
   },
   {
@@ -47,6 +51,7 @@ const products = [
     description: "Precision Ultem® spray pin for focused cleaning jet and aeration.",
     price: "Inquire for Quote",
     imageUrl: "https://picsum.photos/seed/nozzle/600/400",
+    imageHint: "medical nozzle",
     features: ["Ultem® Plastic", "OEM Pattern", "Autoclavable"]
   },
   {
@@ -56,6 +61,7 @@ const products = [
     description: "Rubber biopsy replacement valve. Meets ISO 10993 biocompatibility.",
     price: "Inquire for Quote",
     imageUrl: "https://picsum.photos/seed/valve/600/400",
+    imageHint: "medical valve",
     features: ["ISO 10993", "Heat Resistant", "Perfect Fit"]
   },
   {
@@ -65,6 +71,7 @@ const products = [
     description: "Motorized 3-section bed with CPR function and anti-bacterial finish.",
     price: "Inquire for Quote",
     imageUrl: "https://picsum.photos/seed/icubed/600/400",
+    imageHint: "hospital bed",
     features: ["CPR Function", "NABH Compliant", "motorized"]
   },
   {
@@ -74,6 +81,7 @@ const products = [
     description: "Fiber-optic bundle delivering >40,000 lux illumination intensity.",
     price: "Inquire for Quote",
     imageUrl: "https://picsum.photos/seed/fiber/600/400",
+    imageHint: "fiber optic",
     features: ["6000+ Fibers", "UL Cladding", "Ø3.0 mm"]
   }
 ];
@@ -107,10 +115,12 @@ export function EquipmentCatalog({ limit }: { limit?: number }) {
         {displayProducts.map((product) => (
           <Card key={product.id} className="group overflow-hidden border-border/50 bg-white hover:border-primary/30 hover:shadow-xl transition-all duration-500 rounded-3xl">
             <div className="relative aspect-video overflow-hidden">
-              <img 
+              <Image 
                 src={product.imageUrl} 
                 alt={product.name}
-                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                fill
+                className="object-cover transition-transform duration-700 group-hover:scale-110"
+                data-ai-hint={product.imageHint}
               />
               <div className="absolute top-4 left-4">
                 <Badge variant="secondary" className="bg-white/90 text-primary border-none shadow-sm font-bold backdrop-blur-sm">{product.category}</Badge>

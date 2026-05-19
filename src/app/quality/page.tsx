@@ -1,9 +1,14 @@
+
 "use client";
 
 import { Badge } from "@/components/ui/badge";
 import { ShieldCheck, FileCheck, Landmark, CheckCircle2, Microscope, Award, ClipboardCheck } from "lucide-react";
+import { PlaceHolderImages } from "@/app/lib/image-data";
+import Image from "next/image";
 
 export default function QualityPage() {
+  const labImage = PlaceHolderImages.find(img => img.id === "innovation-lab");
+
   return (
     <div className="container mx-auto px-4 py-24 space-y-24">
       <div className="max-w-3xl space-y-6">
@@ -70,8 +75,14 @@ export default function QualityPage() {
             </ul>
           </div>
           <div className="relative">
-             <div className="aspect-video bg-white/10 rounded-2xl overflow-hidden border border-white/20">
-                <img src="https://picsum.photos/seed/quality-lab/800/600" alt="MedTech Quality Lab" className="w-full h-full object-cover opacity-80" />
+             <div className="relative aspect-video bg-white/10 rounded-2xl overflow-hidden border border-white/20">
+                <Image 
+                  src={labImage?.imageUrl || "https://picsum.photos/seed/quality-lab/800/600"} 
+                  alt={labImage?.description || "MedTech Quality Lab"} 
+                  fill
+                  className="object-cover opacity-80"
+                  data-ai-hint={labImage?.imageHint || "medical lab"}
+                />
              </div>
              <div className="absolute -top-8 -right-8 bg-secondary p-6 rounded-2xl shadow-xl space-y-2">
                 <Microscope className="w-8 h-8 text-white" />
