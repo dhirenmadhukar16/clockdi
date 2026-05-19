@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import { ArrowRight, ChevronRight, ShieldCheck, Award, Landmark, FileCheck, ShoppingBag, Microchip, Zap, Globe, Sparkles } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
+import { AIAdvisorCta } from "@/components/sections/AIAdvisorCta";
 
 export default function Home() {
   return (
@@ -43,7 +44,7 @@ export default function Home() {
               Explore our modular equipment catalog engineered for high-demand surgical and diagnostic environments.
             </p>
           </div>
-          <EquipmentCatalog limit={4} />
+          <EquipmentCatalog limit={6} />
           <div className="mt-16 text-center">
             <Button size="lg" className="h-14 px-10 text-md font-bold group" asChild>
               <Link href="/catalog">
@@ -54,6 +55,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* AI Advisor CTA */}
+      <AIAdvisorCta />
 
       {/* Certifications Section */}
       <section className="py-24 bg-primary text-primary-foreground overflow-hidden">

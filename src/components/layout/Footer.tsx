@@ -1,6 +1,5 @@
-
 import Link from "next/link";
-import { Mail, Phone, MapPin, Linkedin, Twitter, Facebook, Clock, QrCode, Wrench } from "lucide-react";
+import { Mail, Phone, MapPin, Linkedin, Twitter, Facebook, Clock, QrCode, Wrench, ShieldCheck, Stethoscope } from "lucide-react";
 
 export function Footer() {
   return (
@@ -35,13 +34,15 @@ export function Footer() {
         </div>
 
         <div>
-          <h4 className="font-headline font-bold text-lg mb-6">Explore</h4>
+          <h4 className="font-headline font-bold text-lg mb-6 flex items-center gap-2">
+            <ShieldCheck className="w-5 h-5 text-secondary" /> Solutions
+          </h4>
           <ul className="space-y-4 text-sm text-primary-foreground/70">
             <li><Link href="/catalog" className="hover:text-secondary transition-colors">Machinery Catalog</Link></li>
-            <li><Link href="/team" className="hover:text-secondary transition-colors">Our Team</Link></li>
-            <li><Link href="/about" className="hover:text-secondary transition-colors">Quality & Compliance</Link></li>
-            <li><Link href="/privacy" className="hover:text-secondary transition-colors">Privacy Policy</Link></li>
-            <li><Link href="/terms" className="hover:text-secondary transition-colors">Terms of Service</Link></li>
+            <li><Link href="/cabinets" className="hover:text-secondary transition-colors">Scope Storage Cabinets</Link></li>
+            <li><Link href="/veterinary" className="hover:text-secondary transition-colors">Veterinary Endoscopy</Link></li>
+            <li><Link href="/edc-difference" className="hover:text-secondary transition-colors">EDC Difference</Link></li>
+            <li><Link href="/innovation" className="hover:text-secondary transition-colors">Innovation Hub</Link></li>
           </ul>
         </div>
 
@@ -66,9 +67,10 @@ export function Footer() {
 
       <div className="container mx-auto px-4 mt-16 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4 text-[10px] text-primary-foreground/40 uppercase tracking-widest font-bold">
         <p>© {new Date().getFullYear()} Clock Systems Pvt Ltd. ClockPulse Digital is a registered trademark.</p>
-        <div className="flex gap-8">
-           <span className="flex items-center gap-2"><QrCode className="w-3 h-3" /> NABH Traceability Enabled</span>
-           <span>ISO 13485 Certified Facility</span>
+        <div className="flex gap-6">
+           <Link href="/privacy" className="hover:text-white">Privacy Policy</Link>
+           <Link href="/terms" className="hover:text-white">Terms of Service</Link>
+           <span className="flex items-center gap-2"><QrCode className="w-3 h-3" /> NABH Traceability</span>
         </div>
       </div>
     </footer>
