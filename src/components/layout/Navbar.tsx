@@ -4,19 +4,17 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Button } from "@/components/ui/button";
-import { Clock, Menu, X, ShoppingCart } from "lucide-react";
+import { Activity, Menu, X, ShoppingCart } from "lucide-react";
 import { useState } from "react";
 import { cn } from "@/lib/utils";
 
 const navItems = [
   { label: "Home", href: "/" },
-  { label: "Repair", href: "/repair" },
-  { label: "Cabinets", href: "/cabinets" },
-  { label: "Veterinary", href: "/veterinary" },
+  { label: "Products", href: "/catalog" },
+  { label: "Services", href: "/services" },
+  { label: "Quality", href: "/quality" },
   { label: "EDC Difference", href: "/edc-difference" },
-  { label: "Expertise", href: "/innovation" },
-  { label: "About", href: "/about" },
-  { label: "Blog", href: "/blog" },
+  { label: "About Us", href: "/about" },
   { label: "Contact", href: "/contact" },
 ];
 
@@ -28,9 +26,9 @@ export function Navbar() {
     <header className="sticky top-0 z-50 w-full border-b bg-background/80 backdrop-blur-md">
       <div className="container mx-auto px-4 h-16 flex items-center justify-between">
         <Link href="/" className="flex items-center gap-2">
-          <Clock className="w-8 h-8 text-primary" />
+          <Activity className="w-8 h-8 text-primary" />
           <span className="font-headline text-xl font-bold tracking-tighter text-primary">
-            ClockPulse <span className="text-secondary">Digital</span>
+            MedTech <span className="text-secondary">Innovations</span>
           </span>
         </Link>
 

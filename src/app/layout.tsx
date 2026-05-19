@@ -6,8 +6,8 @@ import { Footer } from '@/components/layout/Footer';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'ClockPulse Digital | Precision Hospital Machinery',
-  description: 'ClockPulse Digital (Clock Systems Pvt Ltd) - Leading provider of modular medical equipment and precision hospital machinery.',
+  title: 'MedTech Innovations | Precision Hospital Equipment & Endoscope Parts',
+  description: 'MedTech Innovations Pvt. Ltd. designs and manufactures certified hospital machinery and endoscope components (ISO 13485, NABH-compliant). Over 25 years of quality and service in India.',
 };
 
 export default function RootLayout({
