@@ -3,7 +3,7 @@
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Settings, Tool, Wrench, ShieldCheck, QrCode, PhoneCall, Clock, CheckCircle2 } from "lucide-react";
+import { Settings, Wrench, ShieldCheck, QrCode, PhoneCall, Clock, CheckCircle2 } from "lucide-react";
 import Link from "next/link";
 
 export default function ServicesPage() {
@@ -23,7 +23,7 @@ export default function ServicesPage() {
         {[
           { title: "Installation & Commissioning", desc: "On-site deployment by trained engineers. Leak testing and user training included.", icon: Settings },
           { title: "Annual Maintenance (AMCs)", desc: "Flexible preventive service plans to reduce downtime and repair costs.", icon: Clock },
-          { title: "Spare Parts Supply", desc: "Vast local inventory for nationwide 3-5 day turnaround on wear parts.", icon: Tool },
+          { title: "Spare Parts Supply", desc: "Vast local inventory for nationwide 3-5 day turnaround on wear parts.", icon: Wrench },
           { title: "Calibration & Testing", icon: ShieldCheck, desc: "NABL-accredited in-house lab meets ISO/IEC 17025 standards." },
           { title: "Digital Service Passport", icon: QrCode, desc: "Unique QR code on every machine for instant manuals and history." },
           { title: "Technical Support", icon: PhoneCall, desc: "Direct access to product experts, not call-center bots." }
