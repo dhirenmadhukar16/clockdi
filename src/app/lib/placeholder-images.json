@@ -78,6 +78,30 @@
       "description": "AI in healthcare concept",
       "imageUrl": "https://picsum.photos/seed/blog2/800/500",
       "imageHint": "ai healthcare"
+    },
+    {
+      "id": "edc-bundles",
+      "description": "Comparison of image bundles quality",
+      "imageUrl": "https://picsum.photos/seed/edc1/800/600",
+      "imageHint": "fiber bundles"
+    },
+    {
+      "id": "edc-coil",
+      "description": "Comparison of coil pipe assemblies",
+      "imageUrl": "https://picsum.photos/seed/edc2/800/600",
+      "imageHint": "medical pipe"
+    },
+    {
+      "id": "edc-nozzles",
+      "description": "Comparison of air/water nozzles",
+      "imageUrl": "https://picsum.photos/seed/edc3/800/600",
+      "imageHint": "medical nozzle"
+    },
+    {
+      "id": "edc-covers",
+      "description": "Comparison of C-Covers quality",
+      "imageUrl": "https://picsum.photos/seed/edc4/800/600",
+      "imageHint": "scope cover"
     }
   ]
 }

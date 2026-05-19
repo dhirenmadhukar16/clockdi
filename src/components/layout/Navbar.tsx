@@ -13,6 +13,7 @@ const navItems = [
   { label: "Repair", href: "/repair" },
   { label: "Cabinets", href: "/cabinets" },
   { label: "Veterinary", href: "/veterinary" },
+  { label: "EDC Difference", href: "/edc-difference" },
   { label: "Expertise", href: "/innovation" },
   { label: "About", href: "/about" },
   { label: "Blog", href: "/blog" },
