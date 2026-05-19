@@ -11,24 +11,24 @@ import Image from "next/image";
 
 const categories = [
   "All Inventory",
-  "Insertion Tubes",
-  "Bending Sections",
-  "Air/Water Parts",
-  "Control Bodies",
-  "Distal Tips",
-  "Biopsy Channels",
-  "Imaging Components",
-  "Surgical Instruments",
-  "Hospital Furniture",
-  "Maintenance Tools"
+  "Insertion Tubes & Light Guides",
+  "Bending Sections & Angulation",
+  "Air/Water Insufflation Parts",
+  "Control Bodies & Knobs",
+  "Distal Tips & C-Covers",
+  "Biopsy Channels & Instruments",
+  "Imaging & Illumination Components",
+  "Surgical Endoscopy Instruments",
+  "Hospital Furniture & Patient Support",
+  "Maintenance Tools & Spare Parts"
 ];
 
 const products = [
   {
     id: "p1",
     name: "Insertion Tube – 9.35 mm OD",
-    category: "Insertion Tubes",
-    description: "Flexible PTFE-lined shaft for gastroscopes. Restores channels to OEM specs.",
+    category: "Insertion Tubes & Light Guides",
+    description: "Flexible endoscope shafts and fiber-optic cables that transmit images and light. Made from PTFE-lined stainless assemblies for smooth articulation.",
     price: "Inquire for Quote",
     imageUrl: "https://picsum.photos/seed/itube/600/400",
     imageHint: "medical tubing",
@@ -37,8 +37,8 @@ const products = [
   {
     id: "p2",
     name: "Flexible Bending Section",
-    category: "Bending Sections",
-    description: "Complete assembly for Olympus GIF-HQ190. Restores full 180° range.",
+    category: "Bending Sections & Angulation",
+    description: "Mechanical assemblies enabling tip flexing. Precision-engineered for uniform bend and long life, controlling deflection angles up to 210°.",
     price: "Inquire for Quote",
     imageUrl: "https://picsum.photos/seed/bending/600/400",
     imageHint: "precision engineering",
@@ -47,8 +47,8 @@ const products = [
   {
     id: "p3",
     name: "Air/Water Nozzle Pin",
-    category: "Air/Water Parts",
-    description: "Precision Ultem® spray pin for focused cleaning jet and aeration.",
+    category: "Air/Water Insufflation Parts",
+    description: "Nozzles and connectors managing irrigation and suction. Ensures clear lens cleaning and controlled insufflation in endoscopy.",
     price: "Inquire for Quote",
     imageUrl: "https://picsum.photos/seed/nozzle/600/400",
     imageHint: "medical nozzle",
@@ -56,33 +56,73 @@ const products = [
   },
   {
     id: "p4",
-    name: "Biopsy Forceps Cap Valve",
-    category: "Biopsy Channels",
-    description: "Rubber biopsy replacement valve. Meets ISO 10993 biocompatibility.",
+    name: "Left Control Body Assembly",
+    category: "Control Bodies & Knobs",
+    description: "Ergonomic handpieces and thumb wheels for scope operation. High-grade plastic or alloy knobs provide reliable grip and tactile feedback.",
     price: "Inquire for Quote",
-    imageUrl: "https://picsum.photos/seed/valve/600/400",
-    imageHint: "medical valve",
-    features: ["ISO 10993", "Heat Resistant", "Perfect Fit"]
+    imageUrl: "https://picsum.photos/seed/controlbody/600/400",
+    imageHint: "medical device control",
+    features: ["Ergonomic Design", "PEEK Material", "Custom Branding"]
   },
   {
     id: "p5",
-    name: "Electric ICU Bed",
-    category: "Hospital Furniture",
-    description: "Motorized 3-section bed with CPR function and anti-bacterial finish.",
+    name: "C-Cover Distal Cap",
+    category: "Distal Tips & C-Covers",
+    description: "Removable tip caps for endoscope distal ends. Machined from engineered plastics to protect optics and maintain image quality.",
     price: "Inquire for Quote",
-    imageUrl: "https://picsum.photos/seed/icubed/600/400",
-    imageHint: "hospital bed",
-    features: ["CPR Function", "NABH Compliant", "motorized"]
+    imageUrl: "https://picsum.photos/seed/distaltip/600/400",
+    imageHint: "distal tip",
+    features: ["Engineered Plastic", "Model Specific", "Optical Grade"]
   },
   {
     id: "p6",
-    name: "Light Guide Bundle",
-    category: "Imaging Components",
-    description: "Fiber-optic bundle delivering >40,000 lux illumination intensity.",
+    name: "Biopsy Forceps (Reusable)",
+    category: "Biopsy Channels & Instruments",
+    description: "Durable polymer valves and stainless steel forceps for tissue sampling. All meet ISO 10993 biocompatibility standards.",
     price: "Inquire for Quote",
-    imageUrl: "https://picsum.photos/seed/fiber/600/400",
-    imageHint: "fiber optic",
-    features: ["6000+ Fibers", "UL Cladding", "Ø3.0 mm"]
+    imageUrl: "https://picsum.photos/seed/forceps/600/400",
+    imageHint: "biopsy forceps",
+    features: ["ISO 10993", "Stainless Steel", "Reusable"]
+  },
+  {
+    id: "p7",
+    name: "High-Intensity Light Bundle",
+    category: "Imaging & Illumination Components",
+    description: "Fiber-optic bundles of thousands of filaments ensuring high-intensity transmission and distortion-free visuals.",
+    price: "Inquire for Quote",
+    imageUrl: "https://picsum.photos/seed/imaging/600/400",
+    imageHint: "fiber optic bundle",
+    features: ["6000+ Fibers", "HD Compatible", "Low Loss"]
+  },
+  {
+    id: "p8",
+    name: "5mm Rigid Laparoscope",
+    category: "Surgical Endoscopy Instruments",
+    description: "Rigid and semi-rigid instruments for minimally invasive surgery. Made to meet EN ISO 13485 material and safety norms.",
+    price: "Inquire for Quote",
+    imageUrl: "https://picsum.photos/seed/laparoscope/600/400",
+    imageHint: "rigid endoscope",
+    features: ["EN ISO 13485", "Autoclavable", "High Contrast"]
+  },
+  {
+    id: "p9",
+    name: "Electric ICU Bed (Model X)",
+    category: "Hospital Furniture & Patient Support",
+    description: "Adjustable electric ICU beds and ergonomic surgical chairs. Powder-coated steel frames with anti-bacterial finish.",
+    price: "Inquire for Quote",
+    imageUrl: "https://picsum.photos/seed/hospitalbed/600/400",
+    imageHint: "hospital bed",
+    features: ["NABH Compliant", "Anti-bacterial", "Motorized"]
+  },
+  {
+    id: "p10",
+    name: "Universal O-Ring Service Kit",
+    category: "Maintenance Tools & Spare Parts",
+    description: "Essential service tools and consumables including O-ring sets, calibration jigs, and specialty cleaning brushes.",
+    price: "Inquire for Quote",
+    imageUrl: "https://picsum.photos/seed/tools/600/400",
+    imageHint: "medical tools",
+    features: ["USP Class VI", "Comprehensive Set", "NABL Traceable"]
   }
 ];
 
@@ -128,7 +168,7 @@ export function EquipmentCatalog({ limit }: { limit?: number }) {
             </div>
             <CardContent className="p-8">
               <h3 className="text-xl font-headline font-bold text-primary mb-3 line-clamp-1 group-hover:text-secondary transition-colors">{product.name}</h3>
-              <p className="text-sm text-muted-foreground mb-6 line-clamp-2 leading-relaxed">{product.description}</p>
+              <p className="text-sm text-muted-foreground mb-6 line-clamp-2 leading-relaxed h-[3rem]">{product.description}</p>
               <div className="flex flex-wrap gap-2 mb-2">
                 {product.features.map(f => (
                   <span key={f} className="text-[10px] font-bold uppercase tracking-wider text-secondary px-2 py-0.5 rounded-md bg-secondary/5 border border-secondary/10">

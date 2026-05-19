@@ -1,3 +1,4 @@
+
 "use client";
 
 import { EquipmentCatalog } from "@/components/sections/EquipmentCatalog";
@@ -8,13 +9,16 @@ import { useState } from "react";
 
 const categories = [
   "All Inventory",
-  "Imaging",
-  "Surgery",
-  "Diagnostics",
-  "Respiratory",
-  "Laboratory",
-  "Scope Cabinets",
-  "Parts & Accessories"
+  "Insertion Tubes & Light Guides",
+  "Bending Sections & Angulation",
+  "Air/Water Insufflation Parts",
+  "Control Bodies & Knobs",
+  "Distal Tips & C-Covers",
+  "Biopsy Channels & Instruments",
+  "Imaging & Illumination Components",
+  "Surgical Endoscopy Instruments",
+  "Hospital Furniture & Patient Support",
+  "Maintenance Tools & Spare Parts"
 ];
 
 export default function CatalogPage() {
@@ -26,7 +30,7 @@ export default function CatalogPage() {
         <div className="space-y-4 max-w-2xl">
           <h1 className="text-4xl md:text-5xl font-headline font-bold text-primary">Shop Inventory</h1>
           <p className="text-lg text-muted-foreground leading-relaxed">
-            Explore our curated selection of high-performance medical machinery and precision components.
+            Explore our 10 specialized categories of precision medical machinery, replacement parts, and clinical support equipment.
           </p>
         </div>
         
