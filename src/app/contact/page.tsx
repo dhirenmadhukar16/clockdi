@@ -64,7 +64,9 @@ export default function ContactPage() {
               </div>
               <div className="space-y-1">
                 <div className="text-sm font-bold uppercase tracking-wider text-muted-foreground">Headquarters</div>
-                <div className="text-lg font-bold text-primary">123 Medical Tech Plaza, Healthcare District</div>
+                <div className="text-lg font-bold text-primary">
+                  Rame H.No 560 F/F, L.S., Near Talab Vill Ghitorni, Gadaipur, South West Delhi, New Delhi, Delhi 110030
+                </div>
               </div>
             </div>
           </div>

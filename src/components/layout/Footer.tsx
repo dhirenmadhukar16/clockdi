@@ -47,7 +47,7 @@ export function Footer() {
           <ul className="space-y-4 text-sm text-primary-foreground/70">
             <li className="flex items-start gap-3">
               <MapPin className="w-5 h-5 text-secondary shrink-0" />
-              <span>123 Medical Tech Plaza, Healthcare District, City 4001</span>
+              <span>Rame H.No 560 F/F, L.S., Near Talab Vill Ghitorni, Gadaipur, South West Delhi, New Delhi, Delhi 110030</span>
             </li>
             <li className="flex items-center gap-3">
               <Phone className="w-5 h-5 text-secondary shrink-0" />
