@@ -37,8 +37,8 @@ export function Footer() {
             <li><Link href="/contact" className="hover:text-secondary">Request a Quote</Link></li>
             <li><Link href="/contact" className="hover:text-secondary">Technical Inquiry</Link></li>
             <li><Link href="/veterinary" className="hover:text-secondary">Veterinary Endoscope</Link></li>
-            <li><Link href="#" className="hover:text-secondary">Privacy Policy</Link></li>
-            <li><Link href="#" className="hover:text-secondary">Terms of Service</Link></li>
+            <li><Link href="/privacy" className="hover:text-secondary">Privacy Policy</Link></li>
+            <li><Link href="/terms" className="hover:text-secondary">Terms of Service</Link></li>
           </ul>
         </div>
 
