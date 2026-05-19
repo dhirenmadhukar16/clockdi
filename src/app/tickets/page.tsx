@@ -11,24 +11,66 @@ import { Button } from "@/components/ui/button";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Loader2, ClipboardCheck, History, Clock, AlertTriangle, CheckCircle2 } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
+import { useFirestore } from "@/firebase";
+import { collection, addDoc, serverTimestamp } from "firebase/firestore";
+import { errorEmitter } from "@/firebase/error-emitter";
+import { FirestorePermissionError } from "@/firebase/errors";
 
 export default function ServiceTicketsPage() {
   const { toast } = useToast();
+  const db = useFirestore();
   const [loading, setLoading] = useState(false);
   const [activeTab, setActiveTab] = useState<"new" | "history">("new");
 
-  const handleSubmit = (e: React.FormEvent) => {
+  // Form states
+  const [facility, setFacility] = useState("");
+  const [serial, setSerial] = useState("");
+  const [title, setTitle] = useState("");
+  const [priority, setPriority] = useState("medium");
+  const [contact, setContact] = useState("");
+  const [desc, setDesc] = useState("");
+
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (!db) return;
+    
     setLoading(true);
-    // Mocking Firebase submission
-    setTimeout(() => {
-      setLoading(false);
-      toast({
-        title: "Ticket Submitted Successfully",
-        description: "Your reference number is CP-TKT-9201. A technician will contact you shortly.",
+    
+    const ticketData = {
+      facilityName: facility,
+      serialNumber: serial,
+      title,
+      description: desc,
+      priority,
+      contactEmail: contact,
+      status: 'open',
+      createdAt: serverTimestamp(),
+    };
+
+    addDoc(collection(db, 'service-tickets'), ticketData)
+      .then(() => {
+        setLoading(false);
+        toast({
+          title: "Ticket Submitted Successfully",
+          description: "Your reference has been logged. A technician will contact you shortly.",
+        });
+        // Reset form
+        setFacility("");
+        setSerial("");
+        setTitle("");
+        setPriority("medium");
+        setContact("");
+        setDesc("");
+      })
+      .catch(async (error) => {
+        setLoading(false);
+        const permissionError = new FirestorePermissionError({
+          path: 'service-tickets',
+          operation: 'create',
+          requestResourceData: ticketData,
+        });
+        errorEmitter.emit('permission-error', permissionError);
       });
-      (e.target as HTMLFormElement).reset();
-    }, 1500);
   };
 
   const mockTickets = [
@@ -77,23 +119,44 @@ export default function ServiceTicketsPage() {
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                       <div className="space-y-2">
                         <Label htmlFor="facility">Facility Name</Label>
-                        <Input id="facility" placeholder="City Medical Center" required className="h-12" />
+                        <Input 
+                          id="facility" 
+                          placeholder="City Medical Center" 
+                          required 
+                          className="h-12"
+                          value={facility}
+                          onChange={(e) => setFacility(e.target.value)}
+                        />
                       </div>
                       <div className="space-y-2">
                         <Label htmlFor="serial">Equipment Serial Number</Label>
-                        <Input id="serial" placeholder="e.g. CP-X7000-123" required className="h-12" />
+                        <Input 
+                          id="serial" 
+                          placeholder="e.g. CP-X7000-123" 
+                          required 
+                          className="h-12"
+                          value={serial}
+                          onChange={(e) => setSerial(e.target.value)}
+                        />
                       </div>
                     </div>
 
                     <div className="space-y-2">
                       <Label htmlFor="title">Issue Summary</Label>
-                      <Input id="title" placeholder="Brief title of the problem" required className="h-12" />
+                      <Input 
+                        id="title" 
+                        placeholder="Brief title of the problem" 
+                        required 
+                        className="h-12"
+                        value={title}
+                        onChange={(e) => setTitle(e.target.value)}
+                      />
                     </div>
 
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                       <div className="space-y-2">
                         <Label>Priority Level</Label>
-                        <Select defaultValue="medium">
+                        <Select value={priority} onValueChange={setPriority}>
                           <SelectTrigger className="h-12">
                             <SelectValue placeholder="Select priority" />
                           </SelectTrigger>
@@ -107,13 +170,28 @@ export default function ServiceTicketsPage() {
                       </div>
                       <div className="space-y-2">
                         <Label htmlFor="contact">Contact Email</Label>
-                        <Input id="contact" type="email" placeholder="engineer@facility.org" required className="h-12" />
+                        <Input 
+                          id="contact" 
+                          type="email" 
+                          placeholder="engineer@facility.org" 
+                          required 
+                          className="h-12"
+                          value={contact}
+                          onChange={(e) => setContact(e.target.value)}
+                        />
                       </div>
                     </div>
 
                     <div className="space-y-2">
                       <Label htmlFor="desc">Detailed Description</Label>
-                      <Textarea id="desc" placeholder="Describe symptoms, error codes, and when it occurred..." className="min-h-[150px]" required />
+                      <Textarea 
+                        id="desc" 
+                        placeholder="Describe symptoms, error codes, and when it occurred..." 
+                        className="min-h-[150px]" 
+                        required 
+                        value={desc}
+                        onChange={(e) => setDesc(e.target.value)}
+                      />
                     </div>
 
                     <Button type="submit" size="lg" className="w-full h-14 bg-secondary text-white font-bold" disabled={loading}>

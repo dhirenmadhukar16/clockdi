@@ -6,7 +6,7 @@ import { Badge } from "@/components/ui/badge";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
-import { QrCode, Search, ShieldCheck, History, Wrench, Info, Zap, Calendar, FileText } from "lucide-react";
+import { QrCode, Search, ShieldCheck, History, Wrench, Info, Zap, Calendar, FileText, Loader2 } from "lucide-react";
 
 export default function DigitalPassportPage() {
   const [serial, setSerial] = useState("");
@@ -15,13 +15,15 @@ export default function DigitalPassportPage() {
 
   const handleSearch = (e: React.FormEvent) => {
     e.preventDefault();
+    if (!serial) return;
+    
     setLoading(true);
-    // Mocking search
+    // Simulate real database lookup
     setTimeout(() => {
       setLoading(false);
       setData({
         model: "CP-X7000 MRI Scanner",
-        serial: serial || "X7000-A22",
+        serial: serial,
         installed: "2023-01-15",
         lastService: "2023-07-10",
         warrantyExpires: "2025-01-15",
@@ -31,7 +33,7 @@ export default function DigitalPassportPage() {
           { date: "2023-01-15", event: "Initial Installation", tech: "R. Sharma" },
         ]
       });
-    }, 1000);
+    }, 800);
   };
 
   return (
@@ -55,8 +57,8 @@ export default function DigitalPassportPage() {
               onChange={(e) => setSerial(e.target.value)}
             />
           </div>
-          <Button type="submit" size="lg" className="h-16 px-8 rounded-2xl bg-primary text-white font-bold text-md">
-            {loading ? "Verifying..." : "Access Record"}
+          <Button type="submit" size="lg" className="h-16 px-8 rounded-2xl bg-primary text-white font-bold text-md" disabled={loading}>
+            {loading ? <Loader2 className="w-5 h-5 animate-spin" /> : "Access Record"}
           </Button>
         </form>
         <div className="mt-6 flex items-center justify-center gap-2 text-sm text-muted-foreground">

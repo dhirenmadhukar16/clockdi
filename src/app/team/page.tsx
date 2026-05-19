@@ -12,28 +12,28 @@ const team = [
     role: "Senior Operations Analyst",
     description: "Specializes in clinical workflow optimization and supply chain efficiency for large-scale hospital installations.",
     icon: Settings,
-    image: "https://picsum.photos/seed/team-op-1/400/400"
+    image: "https://picsum.photos/seed/clockpulse-op-team/400/400"
   },
   {
     name: "Dr. Rajesh V.",
     role: "Head of Manufacturing",
     description: "Expert in precision medical engineering with over 15 years of experience in ISO 13485 compliant production.",
     icon: Wrench,
-    image: "https://picsum.photos/seed/team-man-1/400/400"
+    image: "https://picsum.photos/seed/clockpulse-man-team/400/400"
   },
   {
     name: "Priya Malhotra",
     role: "Chief Quality Officer",
     description: "Oversees NABL traceability and CDSCO regulatory compliance across all machinery divisions.",
     icon: ShieldCheck,
-    image: "https://picsum.photos/seed/team-qual-1/400/400"
+    image: "https://picsum.photos/seed/clockpulse-qual-team/400/400"
   },
   {
     name: "Vikram Singh",
     role: "Senior Clinical Engineer",
     description: "Leads the endoscope repair and calibration division, ensuring OEM-equivalent performance for every unit.",
     icon: Stethoscope,
-    image: "https://picsum.photos/seed/team-eng-1/400/400"
+    image: "https://picsum.photos/seed/clockpulse-eng-team/400/400"
   }
 ];
 
@@ -59,11 +59,11 @@ export default function TeamPage() {
             <div className="absolute inset-0 border-2 border-primary/10 rounded-[2.5rem] rotate-3 scale-105 group-hover:rotate-0 transition-transform duration-700" />
             <div className="relative h-full w-full rounded-[2.5rem] overflow-hidden shadow-2xl bg-muted border-4 border-white">
               <Image 
-                src="https://picsum.photos/seed/clockpulse-founder-sudhakar/800/1000" 
+                src="https://picsum.photos/seed/founder-sudhakar-final/800/1000" 
                 alt="Sudhakar - Founder & Managing Director" 
                 fill
                 className="object-cover"
-                data-ai-hint="ceo portrait"
+                data-ai-hint="CEO portrait"
                 priority
               />
             </div>
