@@ -59,7 +59,7 @@ export default function TeamPage() {
             <div className="absolute inset-0 border-2 border-primary/10 rounded-[2.5rem] rotate-3 scale-105 group-hover:rotate-0 transition-transform duration-700" />
             <div className="relative h-full w-full rounded-[2.5rem] overflow-hidden shadow-2xl bg-muted border-4 border-white">
               <Image 
-                src="https://picsum.photos/seed/sudhakar-ceo-v2/800/1000" 
+                src="https://picsum.photos/seed/clockpulse-founder-sudhakar/800/1000" 
                 alt="Sudhakar - Founder & Managing Director" 
                 fill
                 className="object-cover"
