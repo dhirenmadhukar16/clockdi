@@ -1,4 +1,3 @@
-
 "use client";
 
 import { Button } from "@/components/ui/button";
@@ -47,7 +46,7 @@ export default function ContactPage() {
               </div>
               <div className="space-y-1">
                 <div className="text-sm font-bold uppercase tracking-wider text-muted-foreground">Technical Hotline</div>
-                <div className="text-xl font-headline font-bold text-primary">+91 (Toll-Free) 1800-MED-TECH</div>
+                <div className="text-xl font-headline font-bold text-primary">+1 (555) 000-CLOCK</div>
               </div>
             </div>
             <div className="flex gap-6">
@@ -55,8 +54,8 @@ export default function ContactPage() {
                 <MessageSquare className="w-6 h-6 text-secondary" />
               </div>
               <div className="space-y-1">
-                <div className="text-sm font-bold uppercase tracking-wider text-muted-foreground">Whatsapp Support</div>
-                <div className="text-xl font-headline font-bold text-primary">+91 99999-MEDTECH</div>
+                <div className="text-sm font-bold uppercase tracking-wider text-muted-foreground">Direct Support</div>
+                <div className="text-xl font-headline font-bold text-primary">Live Chat Available</div>
               </div>
             </div>
             <div className="flex gap-6">
@@ -65,7 +64,7 @@ export default function ContactPage() {
               </div>
               <div className="space-y-1">
                 <div className="text-sm font-bold uppercase tracking-wider text-muted-foreground">Headquarters</div>
-                <div className="text-lg font-bold text-primary">MedTech Tech Plaza, Medical District, India</div>
+                <div className="text-lg font-bold text-primary">123 Medical Tech Plaza, Healthcare District</div>
               </div>
             </div>
           </div>
@@ -85,45 +84,17 @@ export default function ContactPage() {
                 </div>
               </div>
 
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div className="space-y-2">
-                  <Label htmlFor="phone">Phone Number</Label>
-                  <Input id="phone" placeholder="+91..." className="h-12" />
-                </div>
-                <div className="space-y-2">
-                  <Label htmlFor="org">Organization / Hospital</Label>
-                  <Input id="org" placeholder="City General Hospital" className="h-12" />
-                </div>
-              </div>
-
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div className="space-y-2">
-                  <Label htmlFor="city">City</Label>
-                  <Input id="city" placeholder="Mumbai" className="h-12" />
-                </div>
-                <div className="space-y-2">
-                  <Label htmlFor="interest">Product Interest</Label>
-                  <select id="interest" className="w-full h-12 rounded-md border border-input bg-background px-3 text-sm focus:outline-none focus:ring-2 focus:ring-ring">
-                    <option>Endoscopy Components</option>
-                    <option>Hospital Furniture</option>
-                    <option>Surgical Instruments</option>
-                    <option>AMC / Maintenance Service</option>
-                    <option>OEM Manufacturing</option>
-                  </select>
-                </div>
-              </div>
-
               <div className="space-y-2">
                 <Label htmlFor="message">Message / Detailed Request</Label>
                 <Textarea 
                   id="message" 
-                  placeholder="Details of your request, including SKU if applicable..." 
+                  placeholder="Details of your request..." 
                   className="min-h-[120px]"
                   required
                 />
               </div>
 
-              <Button type="submit" size="lg" className="w-full h-14 text-md font-bold group bg-secondary text-white" disabled={loading}>
+              <Button type="submit" size="lg" className="w-full h-14 text-md font-bold group bg-secondary text-white border-none" disabled={loading}>
                 {loading ? "Transmitting..." : (
                   <>
                     Send Inquiry

@@ -1,4 +1,3 @@
-
 "use client";
 
 import Link from "next/link";
@@ -10,9 +9,9 @@ import { cn } from "@/lib/utils";
 
 const navItems = [
   { label: "Home", href: "/" },
-  { label: "Products", href: "/catalog" },
-  { label: "Services", href: "/services" },
-  { label: "Quality", href: "/quality" },
+  { label: "Scope Cabinets", href: "/cabinets" },
+  { label: "Endoscope Repair", href: "/repair" },
+  { label: "Veterinary Endoscope", href: "/veterinary" },
   { label: "EDC Difference", href: "/edc-difference" },
   { label: "About Us", href: "/about" },
   { label: "Contact", href: "/contact" },
@@ -28,7 +27,7 @@ export function Navbar() {
         <Link href="/" className="flex items-center gap-2">
           <Activity className="w-8 h-8 text-primary" />
           <span className="font-headline text-xl font-bold tracking-tighter text-primary">
-            MedTech <span className="text-secondary">Innovations</span>
+            ClockPulse <span className="text-secondary">Digital</span>
           </span>
         </Link>
 
@@ -46,7 +45,7 @@ export function Navbar() {
               {item.label}
             </Link>
           ))}
-          <Button size="sm" asChild className="ml-4 bg-secondary hover:bg-secondary/90 text-white border-none">
+          <Button size="sm" asChild className="ml-4 bg-secondary hover:bg-secondary/90 text-white border-none shadow-lg shadow-secondary/20">
             <Link href="/catalog" className="flex items-center gap-2">
               <ShoppingCart className="w-4 h-4" />
               Shop Inventory
@@ -78,7 +77,7 @@ export function Navbar() {
               </Link>
             ))}
             <div className="grid grid-cols-1 gap-3 pt-4 border-t">
-              <Button className="w-full bg-secondary text-white" asChild onClick={() => setIsOpen(false)}>
+              <Button className="w-full bg-secondary text-white border-none" asChild onClick={() => setIsOpen(false)}>
                 <Link href="/catalog">Shop Inventory</Link>
               </Button>
             </div>

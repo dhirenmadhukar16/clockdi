@@ -1,4 +1,3 @@
-
 "use client";
 
 import { Badge } from "@/components/ui/badge";
@@ -61,8 +60,8 @@ export default function ServicesPage() {
               ))}
             </div>
             <div className="flex gap-4">
-              <Button size="lg" className="bg-white text-primary hover:bg-white/90">Request AMC Quote</Button>
-              <Button size="lg" variant="outline" className="border-white/20 text-white">Book Technician</Button>
+              <Button size="lg" className="bg-white text-primary hover:bg-white/90 shadow-xl shadow-white/10">Request AMC Quote</Button>
+              <Button size="lg" variant="outline" className="border-white/20 text-white hover:bg-white/10">Book Technician</Button>
             </div>
           </div>
           <div className="bg-white/10 p-10 rounded-[2rem] border border-white/20 space-y-6">
