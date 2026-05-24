@@ -1,15 +1,25 @@
 'use client';
 
-import { EventEmitter } from 'events';
 import { FirestorePermissionError } from './errors';
 
-class ErrorEmitter extends EventEmitter {
-  emit(event: 'permission-error', error: FirestorePermissionError): boolean {
-    return super.emit(event, error);
+type Listener = (error: FirestorePermissionError) => void;
+
+class ErrorEmitter {
+  private listeners: Set<Listener> = new Set();
+
+  on(event: 'permission-error', listener: Listener): this {
+    this.listeners.add(listener);
+    return this;
   }
 
-  on(event: 'permission-error', listener: (error: FirestorePermissionError) => void): this {
-    return super.on(event, listener);
+  off(event: 'permission-error', listener: Listener): this {
+    this.listeners.delete(listener);
+    return this;
+  }
+
+  emit(event: 'permission-error', error: FirestorePermissionError): boolean {
+    this.listeners.forEach((listener) => listener(error));
+    return this.listeners.size > 0;
   }
 }
 
