@@ -1,4 +1,3 @@
-
 "use client";
 
 import { Button } from "@/components/ui/button";
@@ -6,7 +5,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import { Card, CardContent } from "@/components/ui/card";
-import { Phone, Mail, MapPin, Send, MessageSquare } from "lucide-react";
+import { Phone, Mail, MapPin, Send, MessageSquare, Briefcase, Wrench } from "lucide-react";
 import { useState } from "react";
 import { useToast } from "@/hooks/use-toast";
 
@@ -50,15 +49,23 @@ export default function ContactPage() {
                 <div className="text-xl font-headline font-bold text-primary">+91 9891124293</div>
               </div>
             </div>
+
             <div className="flex gap-6">
               <div className="w-14 h-14 rounded-2xl bg-secondary/10 flex items-center justify-center shrink-0">
-                <MessageSquare className="w-6 h-6 text-secondary" />
+                <Mail className="w-6 h-6 text-secondary" />
               </div>
-              <div className="space-y-1">
-                <div className="text-sm font-bold uppercase tracking-wider text-muted-foreground">Direct Support</div>
-                <div className="text-xl font-headline font-bold text-primary">Live Chat Available</div>
+              <div className="space-y-4 flex-1">
+                <div>
+                  <div className="text-sm font-bold uppercase tracking-wider text-muted-foreground">Sales & Inquiries</div>
+                  <div className="text-lg font-headline font-bold text-primary">Sales@clockmedical.in</div>
+                </div>
+                <div>
+                  <div className="text-sm font-bold uppercase tracking-wider text-muted-foreground">Technical & Service</div>
+                  <div className="text-lg font-headline font-bold text-primary">service@clockmedical.in</div>
+                </div>
               </div>
             </div>
+
             <div className="flex gap-6">
               <div className="w-14 h-14 rounded-2xl bg-secondary/10 flex items-center justify-center shrink-0">
                 <MapPin className="w-6 h-6 text-secondary" />
@@ -98,7 +105,7 @@ export default function ContactPage() {
               </div>
 
               <div className="space-y-2">
-                <p className="text-sm text-muted-foreground">Or call us directly at <span className="font-bold text-primary">+91 9891124293</span></p>
+                <p className="text-sm text-muted-foreground">Or reach us via WhatsApp at <span className="font-bold text-primary">+91 9891124293</span></p>
               </div>
 
               <Button type="submit" size="lg" className="w-full h-14 text-md font-bold group bg-secondary text-white border-none" disabled={loading}>

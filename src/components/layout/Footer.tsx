@@ -1,6 +1,5 @@
-
 import Link from "next/link";
-import { Mail, Phone, MapPin, Linkedin, Twitter, Facebook, Clock, QrCode, Wrench, ShieldCheck, Stethoscope } from "lucide-react";
+import { Mail, Phone, MapPin, Linkedin, Twitter, Facebook, Clock, QrCode, Wrench, ShieldCheck } from "lucide-react";
 
 export function Footer() {
   return (
@@ -59,7 +58,7 @@ export function Footer() {
             </li>
             <li className="flex items-center gap-3">
               <Mail className="w-5 h-5 text-secondary shrink-0" />
-              <span>CLOCKMEDICALSYSTEM@GMAIL.COM</span>
+              <span>Sales@clockmedical.in</span>
             </li>
           </ul>
         </div>

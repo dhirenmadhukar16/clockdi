@@ -54,7 +54,7 @@ export default function PrivacyPolicyPage() {
         <section className="space-y-4">
           <h2 className="text-2xl font-headline font-bold text-primary">6. Contact Us</h2>
           <p>
-            If you have questions regarding our privacy practices or wish to request the deletion of your professional data, please contact us at CLOCKMEDICALSYSTEM@GMAIL.COM.
+            If you have questions regarding our privacy practices or wish to request the deletion of your professional data, please contact us at service@clockmedical.in.
           </p>
         </section>
       </div>

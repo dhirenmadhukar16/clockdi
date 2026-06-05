@@ -1,4 +1,3 @@
-
 "use client";
 
 import { Badge } from "@/components/ui/badge";
@@ -88,7 +87,7 @@ export default function TeamPage() {
               <a href="#" className="p-4 bg-primary text-white rounded-2xl hover:bg-secondary transition-all hover:scale-110 shadow-lg shadow-primary/20">
                 <Linkedin className="w-6 h-6" />
               </a>
-              <a href="mailto:CLOCKMEDICALSYSTEM@GMAIL.COM" className="p-4 bg-primary text-white rounded-2xl hover:bg-secondary transition-all hover:scale-110 shadow-lg shadow-primary/20">
+              <a href="mailto:Sales@clockmedical.in" className="p-4 bg-primary text-white rounded-2xl hover:bg-secondary transition-all hover:scale-110 shadow-lg shadow-primary/20">
                 <Mail className="w-6 h-6" />
               </a>
             </div>
