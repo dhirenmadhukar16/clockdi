@@ -1,3 +1,4 @@
+
 import Link from "next/link";
 import { Mail, Phone, MapPin, Linkedin, Twitter, Facebook, Clock, QrCode, Wrench, ShieldCheck, Stethoscope } from "lucide-react";
 
@@ -26,7 +27,6 @@ export function Footer() {
           </h4>
           <ul className="space-y-4 text-sm text-primary-foreground/70">
             <li><Link href="/parts" className="hover:text-secondary transition-colors">Spare Parts Catalog</Link></li>
-            <li><Link href="/tickets" className="hover:text-secondary transition-colors">Submit Service Ticket</Link></li>
             <li><Link href="/digital-passport" className="hover:text-secondary transition-colors">Digital Passport Portal</Link></li>
             <li><Link href="/repair" className="hover:text-secondary transition-colors">Endoscope Repair</Link></li>
             <li><Link href="/advisor" className="hover:text-secondary transition-colors">AI Equipment Advisor</Link></li>
@@ -51,7 +51,7 @@ export function Footer() {
           <ul className="space-y-4 text-sm text-primary-foreground/70">
             <li className="flex items-start gap-3">
               <MapPin className="w-5 h-5 text-secondary shrink-0" />
-              <span>Rame H.No 560 F/F, L.S., Near Talab Vill Ghitorni, Gadaipur, South West Delhi, Delhi 110030</span>
+              <span>Rame H.No 560 F/F, L.S., Near Talab Vill Ghitorni, Gadaipur, South West Delhi, New Delhi, Delhi 110030</span>
             </li>
             <li className="flex items-center gap-3">
               <Phone className="w-5 h-5 text-secondary shrink-0" />

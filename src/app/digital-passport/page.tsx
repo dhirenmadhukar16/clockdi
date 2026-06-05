@@ -6,7 +6,7 @@ import { Badge } from "@/components/ui/badge";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
-import { QrCode, Search, ShieldCheck, History, Wrench, Info, Zap, Calendar, FileText, Loader2 } from "lucide-react";
+import { QrCode, Search, ShieldCheck, History, Info, Zap, Calendar, FileText, Loader2 } from "lucide-react";
 
 export default function DigitalPassportPage() {
   const [serial, setSerial] = useState("");
@@ -128,11 +128,6 @@ export default function DigitalPassportPage() {
                     </div>
                   </div>
                 ))}
-                <Button className="w-full h-12 mt-4 bg-primary text-white rounded-2xl" asChild>
-                  <a href="/tickets">
-                    <Wrench className="w-4 h-4 mr-2" /> Book Next Service
-                  </a>
-                </Button>
               </CardContent>
             </Card>
           </div>

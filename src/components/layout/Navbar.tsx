@@ -1,3 +1,4 @@
+
 "use client";
 
 import Link from "next/link";
@@ -17,7 +18,6 @@ const navItems = [
   { label: "Home", href: "/" },
   { label: "Catalog", href: "/catalog" },
   { label: "Spare Parts", href: "/parts" },
-  { label: "Service Tickets", href: "/tickets" },
   { label: "Digital Passport", href: "/digital-passport" },
 ];
 
