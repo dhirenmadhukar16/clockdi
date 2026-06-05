@@ -170,9 +170,9 @@ export default function VeterinaryPage() {
                     <span key={brand} className="px-4 py-2 bg-white/10 rounded-full text-sm font-bold">{brand}</span>
                   ))}
                 </div>
-                <Button size="lg" className="bg-secondary hover:bg-secondary/90 text-white h-14 px-8" asChild>
-                  <Link href="/contact">Request Repair Quote</Link>
-                </Button>
+                <button className="mt-6 px-10 py-5 bg-secondary text-white rounded-2xl font-bold hover:bg-secondary/90 transition-all hover:scale-105" onClick={() => window.location.href='/contact'}>
+                  Request Repair Quote
+                </button>
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 {[
@@ -229,12 +229,12 @@ export default function VeterinaryPage() {
               Contact our specialists to discuss your veterinary endoscopy needs, inventory availability, or repair requests.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center pt-4">
-              <Button size="lg" className="bg-white text-primary hover:bg-white/90 h-14 px-10 font-bold" asChild>
-                <Link href="/contact">Get Instant Quote</Link>
-              </Button>
-              <Button size="lg" variant="outline" className="border-white/20 text-white h-14 px-10">
-                Call (866) 645-0649
-              </Button>
+              <button className="px-10 py-5 bg-white text-primary rounded-2xl font-bold hover:bg-white/90 transition-all hover:scale-105" onClick={() => window.location.href='/contact'}>
+                Get Instant Quote
+              </button>
+              <button className="px-10 py-5 bg-transparent border-2 border-white/20 text-white rounded-2xl font-bold hover:bg-white/10 transition-all">
+                Call +91 9891124293
+              </button>
             </div>
           </div>
         </div>

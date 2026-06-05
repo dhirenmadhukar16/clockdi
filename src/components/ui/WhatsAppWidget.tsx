@@ -1,3 +1,4 @@
+
 'use client';
 
 import { useState } from 'react';
@@ -9,7 +10,7 @@ export function WhatsAppWidget() {
   const [isOpen, setIsOpen] = useState(false);
   const [message, setMessage] = useState('');
   
-  const phoneNumber = "919999999999"; // Replace with actual WhatsApp number
+  const phoneNumber = "919891124293"; // Updated with actual WhatsApp number
   const defaultMessage = "Hello ClockPulse Digital team, I'm interested in your medical equipment.";
   
   const handleSendMessage = (e: React.FormEvent) => {

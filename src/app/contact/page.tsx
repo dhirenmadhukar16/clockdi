@@ -1,3 +1,4 @@
+
 "use client";
 
 import { Button } from "@/components/ui/button";
@@ -46,7 +47,7 @@ export default function ContactPage() {
               </div>
               <div className="space-y-1">
                 <div className="text-sm font-bold uppercase tracking-wider text-muted-foreground">Technical Hotline</div>
-                <div className="text-xl font-headline font-bold text-primary">+1 (555) 000-CLOCK</div>
+                <div className="text-xl font-headline font-bold text-primary">+91 9891124293</div>
               </div>
             </div>
             <div className="flex gap-6">
@@ -94,6 +95,10 @@ export default function ContactPage() {
                   className="min-h-[120px]"
                   required
                 />
+              </div>
+
+              <div className="space-y-2">
+                <p className="text-sm text-muted-foreground">Or call us directly at <span className="font-bold text-primary">+91 9891124293</span></p>
               </div>
 
               <Button type="submit" size="lg" className="w-full h-14 text-md font-bold group bg-secondary text-white border-none" disabled={loading}>

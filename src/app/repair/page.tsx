@@ -1,3 +1,4 @@
+
 "use client";
 
 import { Button } from "@/components/ui/button";
@@ -136,7 +137,7 @@ export default function RepairPage() {
                 <Link href="/contact?service=repair">Start Your Repair Inquiry</Link>
               </Button>
               <Button size="lg" variant="outline" className="border-white/20 hover:bg-white/10 h-14 px-8 text-white">
-                Call (866) 645-0649
+                Call +91 9891124293
               </Button>
             </div>
           </div>
@@ -263,12 +264,12 @@ export default function RepairPage() {
             Contact our engineering team directly to discuss your scope service needs or request a loaner unit.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center pt-4">
-            <Button size="lg" className="bg-white text-primary hover:bg-white/90 h-14 px-10 font-bold border-none" asChild>
-              <Link href="/contact">Request Service Quote</Link>
-            </Button>
-            <Button size="lg" variant="outline" className="border-white/20 text-white h-14 px-10 hover:bg-white/10">
+            <button className="px-10 py-5 bg-white text-primary rounded-2xl font-bold hover:bg-white/90 transition-all hover:scale-105 shadow-2xl" onClick={() => window.location.href='/contact'}>
+              Request Service Quote
+            </button>
+            <button className="px-10 py-5 bg-transparent border-2 border-white/20 text-white rounded-2xl font-bold hover:bg-white/10 transition-all">
               Technical Consultation
-            </Button>
+            </button>
           </div>
         </div>
       </section>

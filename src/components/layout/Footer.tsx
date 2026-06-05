@@ -55,7 +55,7 @@ export function Footer() {
             </li>
             <li className="flex items-center gap-3">
               <Phone className="w-5 h-5 text-secondary shrink-0" />
-              <span>+1 (555) 000-CLOCK</span>
+              <span>+91 9891124293</span>
             </li>
             <li className="flex items-center gap-3">
               <Mail className="w-5 h-5 text-secondary shrink-0" />
